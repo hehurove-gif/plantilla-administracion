@@ -216,7 +216,7 @@ describe('GitHub y crédito del pie', () => {
   it('el pie incluye el crédito con enlace https', () => {
     const credit = validateContent(realRaw()).site.footer.credit!;
     expect(credit.text).toBe('Developed by');
-    expect(credit.name).toBe('hetor.dev');
+    expect(credit.name).toBe('Hetor');
     expect(credit.href).toBe('https://hetor.dev');
   });
 
