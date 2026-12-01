@@ -1,3 +1,4 @@
+import { asset } from '@/utils/basePath';
 import type { Section } from '@/types/content';
 import { Button } from '@/components/ui/Button';
 import { WhatsappButton } from '@/components/ui/WhatsappButton';
@@ -36,7 +37,7 @@ export function Hero({ eyebrow, title, titleHighlight, subtitle, image, primaryC
 
           {image && (
             <img
-              src={image}
+              src={asset(image)}
               alt=""
               className="order-first w-full max-w-xs rounded-theme border border-line bg-surface object-cover md:order-none md:max-w-sm"
             />

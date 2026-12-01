@@ -1,3 +1,4 @@
+import { asset } from '@/utils/basePath';
 import type { Section } from '@/types/content';
 import { SectionShell } from '@/components/ui/SectionShell';
 
@@ -12,7 +13,7 @@ export function TextBlock({ eyebrow, title, paragraphs, image }: Props) {
             <p key={i}>{p}</p>
           ))}
         </div>
-        {image && <img src={image} alt="" className="w-full max-w-xs rounded-theme border border-line bg-surface object-cover" />}
+        {image && <img src={asset(image)} alt="" className="w-full max-w-xs rounded-theme border border-line bg-surface object-cover" />}
       </div>
     </SectionShell>
   );

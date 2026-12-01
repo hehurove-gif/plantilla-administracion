@@ -1,5 +1,7 @@
 # Plantilla Jamstack (Fases 1 + 2)
 
+**Es una plantilla de prueba para usar [Pages CMS](https://pagescms.org).**
+
 Plantilla web reutilizable: **React + TypeScript + Vite + Tailwind**, con el contenido en archivos JSON versionados en Git y validado con **Zod**. Sin base de datos ni backend.
 
 > Estado: Fase 1 (núcleo React) y Fase 2 (contenido desacoplado y validación). Aún **no** incluye Pages CMS (Fase 3), GitHub Actions (Fase 4) ni analítica (Fase 5).
@@ -54,3 +56,7 @@ docs/               content-model.md, deployment.md
 Ver `docs/content-model.md` para los tipos de sección.
 
 Publicación, validación en GitHub Actions y vistas previas por rama/PR: `docs/deployment.md`.
+
+## hetor.dev/tools/plantilla-administracion
+
+`wrangler.jsonc` publica la app en `https://hetor.dev/tools/plantilla-administracion/` y la mantiene en su URL `workers.dev`. `worker.js` quita el prefijo antes de buscar cada archivo. No requiere variables ni cambios en el panel (Deploy command: `npx wrangler deploy`).

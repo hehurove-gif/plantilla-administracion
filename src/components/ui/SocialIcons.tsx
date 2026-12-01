@@ -1,3 +1,4 @@
+import { asset } from '@/utils/basePath';
 import { content } from '@/content/loader';
 import { whatsappLink } from '@/utils/whatsapp';
 
@@ -25,7 +26,7 @@ export function SocialIcons() {
             title={LABELS[s.network]}
             className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-line bg-surface transition-colors hover:border-primary/60"
           >
-            <img src={`/social/${s.network}.png`} alt="" width={24} height={24} className="h-6 w-6" />
+            <img src={asset(`/social/${s.network}.png`)} alt="" width={24} height={24} className="h-6 w-6" />
           </a>
         </li>
       ))}

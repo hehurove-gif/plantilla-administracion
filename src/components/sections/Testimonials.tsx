@@ -1,3 +1,4 @@
+import { asset } from '@/utils/basePath';
 import type { Section } from '@/types/content';
 import { content } from '@/content/loader';
 import { SectionShell } from '@/components/ui/SectionShell';
@@ -14,7 +15,7 @@ export function Testimonials({ eyebrow, title, limit }: Props) {
             <figure className="h-full rounded-theme border border-line bg-surface p-6">
               <blockquote>“{t.quote}”</blockquote>
               <figcaption className="mt-4 flex items-center gap-3 text-sm">
-                {t.image && <img src={t.image} alt="" className="h-10 w-10 rounded-full object-cover" />}
+                {t.image && <img src={asset(t.image)} alt="" className="h-10 w-10 rounded-full object-cover" />}
                 <span>
                   <strong>{t.author}</strong>
                   {t.role && <span className="block text-muted">{t.role}</span>}

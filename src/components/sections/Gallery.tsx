@@ -1,3 +1,4 @@
+import { asset } from '@/utils/basePath';
 import type { Section } from '@/types/content';
 import { SectionShell } from '@/components/ui/SectionShell';
 
@@ -10,7 +11,7 @@ export function Gallery({ eyebrow, title, intro, images }: Props) {
         {images.map((g, i) => (
           <li key={i}>
             <figure>
-              <img src={g.image} alt={g.alt} loading="lazy" className="aspect-[4/3] w-full rounded-theme border border-line bg-surface object-cover" />
+              <img src={asset(g.image)} alt={g.alt} loading="lazy" className="aspect-[4/3] w-full rounded-theme border border-line bg-surface object-cover" />
               {g.caption && <figcaption className="mt-2 text-sm text-muted">{g.caption}</figcaption>}
             </figure>
           </li>

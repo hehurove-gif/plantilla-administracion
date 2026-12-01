@@ -1,3 +1,4 @@
+import { asset } from '@/utils/basePath';
 import type { Section } from '@/types/content';
 import { content } from '@/content/loader';
 import { SectionShell } from '@/components/ui/SectionShell';
@@ -11,10 +12,10 @@ export function Projects({ eyebrow, title, intro, limit, visitLabel }: Props) {
       <ul className="grid gap-6 md:grid-cols-2">
         {items.map((p) => (
           <li key={p.id} className="flex flex-col overflow-hidden rounded-theme border border-line bg-surface">
-            {p.cover && <img src={p.cover} alt="" loading="lazy" className="aspect-video w-full object-cover" />}
+            {p.cover && <img src={asset(p.cover)} alt="" loading="lazy" className="aspect-video w-full object-cover" />}
             <div className="flex flex-1 flex-col p-6">
             <div className="flex items-start gap-4">
-              {p.image && <img src={p.image} alt="" className="h-12 w-12 shrink-0 rounded-xl border border-line object-contain" />}
+              {p.image && <img src={asset(p.image)} alt="" className="h-12 w-12 shrink-0 rounded-xl border border-line object-contain" />}
               <div className="min-w-0">
                 {p.tag && <p className="font-mono text-xs text-secondary">{p.tag}</p>}
                 <h3 className="text-xl font-semibold">{p.title}</h3>

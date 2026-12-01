@@ -1,3 +1,4 @@
+import { asset } from '@/utils/basePath';
 import type { Section } from '@/types/content';
 import { content } from '@/content/loader';
 import { Icon } from '@/components/ui/Icon';
@@ -12,7 +13,7 @@ export function Services({ eyebrow, title, intro, limit }: Props) {
       <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {items.map((s, i) => (
           <li key={s.id} className="overflow-hidden rounded-theme border border-line bg-surface transition-colors hover:border-primary/60">
-            {s.image && <img src={s.image} alt="" loading="lazy" className="aspect-[2/1] w-full object-cover" />}
+            {s.image && <img src={asset(s.image)} alt="" loading="lazy" className="aspect-[2/1] w-full object-cover" />}
             <div className="p-6">
             <div className="flex items-center justify-between">
               <span className="font-mono text-sm text-secondary">{String(i + 1).padStart(2, '0')}</span>

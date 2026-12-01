@@ -18,6 +18,8 @@ function inlineTheme(): Plugin {
 }
 
 export default defineConfig({
+  // Rutas relativas: la misma compilación sirve en la raíz y en una subruta de un nivel.
+  base: './',
   plugins: [react(), tailwindcss(), inlineTheme()],
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },

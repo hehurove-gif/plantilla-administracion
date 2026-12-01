@@ -2,8 +2,10 @@ import { createBrowserRouter } from 'react-router-dom';
 import { Layout } from '@/components/layout/Layout';
 import { ContentPage } from '@/pages/ContentPage';
 import { NotFound } from '@/pages/NotFound';
+import { basePath } from '@/utils/basePath';
 
-export const router = createBrowserRouter([
+export const router = createBrowserRouter(
+  [
   {
     element: <Layout />,
     children: [
@@ -13,4 +15,6 @@ export const router = createBrowserRouter([
       { path: '*', element: <NotFound /> },
     ],
   },
-]);
+  ],
+  { basename: basePath || '/' },
+);
