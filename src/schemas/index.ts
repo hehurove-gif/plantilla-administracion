@@ -57,7 +57,7 @@ export const siteSchema = z.object({
     navTitle: z.string().min(1),
     contactTitle: z.string().min(1),
     rights: z.string().min(1),
-    /** Crédito opcional del desarrollador (ej. "Developed by Hetor"). Quítalo para ocultarlo. */
+    /** Crédito opcional del desarrollador (ej. "Developed by hetor.dev"). Quítalo para ocultarlo. */
     credit: z
       .object({
         text: z.string().min(1),

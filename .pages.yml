@@ -104,7 +104,7 @@ content:
         label: Texto del crédito (ej. Developed by)
         type: string
       - name: name
-        label: Nombre con enlace (ej. Hetor)
+        label: Nombre con enlace (ej. hetor.dev)
         type: string
       - name: href
         label: Enlace del crédito (https://...)
